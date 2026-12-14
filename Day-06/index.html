@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+    <h1>Student Registration Form</h1>
+
+    <form action="#" method="post">
+        <fieldset><legend>Student Login Details</legend>
+        <p>
+        <label for="FULL NAME">FULL NAME:</label>
+        <input type="text" name="FULL NAME" id="FULL NAME" placeholder="John Doe" required>
+        </p>
+
+        <p>
+        <label for="EMAIL">EMAIL:</label>
+        <input type="email" name="EMAIL" id="EMAIL" placeholder="johndoe123@example.com" required>
+        </p>
+
+        <p>
+        <label for="PASSWORD">PASSWORD:</label>
+        <input type="password" name="PASSWORD" id="PASSWORD" placeholder="************" required>
+        </p>
+        </fieldset>
+
+        <fieldset><legend>Student Personal Details</legend>
+        <p>
+        <label for="PHONE NUMBER">PHONE NUMBER:</label>
+        <input type="tel" name="PHONE NUMBER" id="PHONE NUMBER" placeholder="08012345678" maxlength="11" pattern="[0-9]{11}">
+        </p>
+
+        <p>
+        <label for="DATE OF BIRTH">DATE OF BIRTH:</label>
+        <input type="date" name="DATE OF BIRTH" id="DATE OF BIRTH" required>
+        </p>
+
+        <p>
+        <label for="GENDER">GENDER:</label>
+        <input type="radio" name="GENDER" id="MALE" value="MALE" required>
+        <label for="MALE">MALE</label>
+        <input type="radio" name="GENDER" id="FEMALE" value="FEMALE" required>
+        <label for="FEMALE">FEMALE</label>
+        <input type="radio" name="GENDER" id="OTHER" value="OTHER" required>
+        <label for="OTHER">OTHER</label>
+        </p>
+        </fieldset>
+
+        <fieldset><legend>Course Details</legend>
+        <p>
+            <label for="COURSE OFFERED">COURSE OFFERED:</label>
+            <select name="COURSE OFFERED" id="COURSE OFFERED" required>
+                <option value="">Select Course</option>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="javascript">JavaScript</option>
+            </select>
+        </p>
+        </fieldset>
+
+        <fieldset><legend>Interests</legend>
+        <p>
+            <label for="Reading" class="checkbox">Reading:</label>
+            <input type="checkbox" name="Reading" id="Reading">
+
+            <label for="Tutoring" class="checkbox">Tutoring:</label>
+            <input type="checkbox" name="Tutoring" id="Tutoring">
+
+            <label for="Debate" class="checkbox">Debate:</label>
+            <input type="checkbox" name="Debate" id="Debate">
+
+            <label for="Chess" class="checkbox">Chess:</label>
+            <input type="checkbox" name="Chess" id="Chess">
+        </p>
+
+        <p>
+            <label for="Judo" class="checkbox">Judo:</label>
+            <input type="checkbox" name="Judo" id="Judo">
+
+            <label for="Football" class="checkbox">Football:</label>
+            <input type="checkbox" name="Football" id="Football">
+
+            <label for="Basketball" class="checkbox">Basketball:</label>
+            <input type="checkbox" name="Basketball" id="Basketball">
+
+            <label for="Swimming" class="checkbox">Swimming:</label>
+            <input type="checkbox" name="Swimming" id="Swimming">
+        </p>
+
+        <p>
+            <label for="Photography" class="checkbox">Photography:</label>
+            <input type="checkbox" name="Photography" id="Photography">
+
+            <label for="Content Creation" class="checkbox">Content Creation:</label>
+            <input type="checkbox" name="Content Creation" id="Content Creation">
+
+            <label for="Hand Crafting" class="checkbox">Hand Crafting:</label>
+            <input type="checkbox" name="Hand Crafting" id="Hand Crafting">
+
+            <label for="Coding" class="checkbox">Coding:</label>
+            <input type="checkbox" name="Coding" id="Coding">
+        </p>
+        
+
+        <p>
+            <label for="Others">Others:</label>
+            <textarea name="Others" id="Others" maxlength="100" placeholder="Other interests not mentioned..."></textarea>
+        </p>
+        </fieldset>
+
+        <fieldset><legend>Other Information</legend>
+        <p>
+           <label for="Message">Message:</label>
+            <textarea name="Message" id="Message" maxlength="160" placeholder="Enter your message here..."></textarea> 
+        </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </p>
+        
+    </form>
+</body>
+</html>
