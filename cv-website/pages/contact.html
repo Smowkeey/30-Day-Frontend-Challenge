@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is a mini-project that shows Babafemi Adedamola CV, every skill he has learnt so far in software development, and how to contact him for any inquiries or collaborations.">
+    <meta name="author" content="Babafemi Adedamola">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="../images/Webicon.PNG" type="image/png">
+    <title>Contact Me</title>
+</head>
+<body>
+    <header>
+      <h1 id="Contact">
+        Contact Me
+      </h1> 
+      <p>
+        If you have any inquiries or would like to collaborate, please feel free to reach out to me using the contact information provided below. I am always open to discussing new opportunities and ideas. A reply will be sent to your preferred means of communication within 24 hours.
+      </p>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main>
+        <h2>Submit your enquiry</h2>
+        
+        <form action="#" method="post">
+            <fieldset><legend>Contact Details</legend>
+            <p>
+            <label for="FULLNAME">FULL NAME:</label>
+            <input type="text" name="FULL NAME" id="FULLNAME" placeholder="John Doe" required>
+            </p>
+
+            <p>
+            <label for="EMAIL">EMAIL:</label>
+            <input type="email" name="EMAIL" id="EMAIL" placeholder="johndoe123@example.com" required>
+            </p>
+
+            <p>
+            <label for="PHONENUMBER">PHONE NUMBER:</label>
+            <input type="tel" name="PHONE NUMBER" id="PHONENUMBER" placeholder="08012345678" maxlength="11" pattern="[0-9]{11}">
+            </p>
+            </fieldset>
+
+        <fieldset><legend>Inquiry Details</legend>
+            <p>
+                <label for="InquiryType">INQUIRY TYPE:</label>
+                <select name="Inquiry Type" id="InquiryType" required>
+                    <option value="">Select an option</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                    <option value="Work">Work</option>
+                    <option value="Learning Opportunity">Learning Opportunity</option>
+                    <option value="Collaboration Opportunity">Collaboration Opportunity</option>
+                    <option value="Feedback">Feedback</option>
+                </select>
+            </p>
+            <p>
+                <label for="MESSAGE">MESSAGE:</label>
+                <textarea name="MESSAGE" id="MESSAGE" maxlength="120" placeholder="Type your inquiry here..." required></textarea>
+
+            <p>
+                How would you like to be contacted?<br>
+                <label>
+                    <input type="radio" value="Email" name="PREFERRED CONTACT METHOD" required> Email
+                </label><br>
+                <label>
+                    <input type="radio" value="Phone" name="PREFERRED CONTACT METHOD" required> Phone
+                </label><br>
+                <label>
+                    <input type="radio" value="WhatsApp" name="PREFERRED CONTACT METHOD" required> WhatsApp
+                </label><br>
+                <label>
+                    <input type="radio" value="Telegram" name="PREFERRED CONTACT METHOD" required> Telegram
+                </label><br>
+                <label>
+                    <input type="radio" value="LinkedIn" name="PREFERRED CONTACT METHOD" required> LinkedIn
+                </label><br>
+                <label>
+                    <input type="radio" value="Facebook" name="PREFERRED CONTACT METHOD" required> Facebook
+                </label><br>
+                <label>
+                    <input type="radio" value="X" name="PREFERRED CONTACT METHOD" required> X
+                </label><br>
+                <label>
+                    <input type="radio" value="Instagram" name="PREFERRED CONTACT METHOD" required> Instagram
+                </label><br>
+                <label>
+                    <input type="radio" value="TikTok" name="PREFERRED CONTACT METHOD" required> TikTok
+                </label><br>
+                <label for="SOCIALMEDIAHANDLE">Social Media Handle:</label>
+                    <textarea name="MESSAGE" id="SOCIALMEDIAHANDLE" maxlength="40" placeholder="@example" required></textarea>
+            </p>
+        </fieldset>
+            
+            <fieldset><legend>How did you hear about me?</legend>
+                <p>
+                    <label>
+                        <input type="checkbox" name="HearAboutMe" value="Online Search" id="OnlineSearch">
+                        Online Search
+                    </label><br>
+                    <label>
+                        <input type="checkbox" name="HearAboutMe" value="Social Media" id="SocialMedia">
+                        Social Media
+                    </label><br>
+                    <label>
+                        <input type="checkbox" name="HearAboutMe" value="Referral" id="Referral">
+                        Referral
+                    </label><br>
+                    <label>
+                        <input type="checkbox" name="HearAboutMe" value="Advertisement" id="Advertisement">
+                        Advertisement
+                    </label><br>
+                    <label>
+                        <input type="checkbox" name="HearAboutMe" value="Event" id="Event">
+                        Event
+                    </label><br>
+                </p>
+            </fieldset>
+            <p>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </p>
+
+        </form>
+        <footer>
+            <a href="mailto:babafemiadedamola@gmail.com" target="_blank">Email</a>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/babafemi-gbadamosi" target="_blank">LinkedIn</a></p>
+            <p>Phone: +234 812 625 0010</p>
+            <p>WhatsApp: +234 812 625 0010</p>
+            <p><small>&copy; 2026 Babafemi Adedamola. All rights reserved.</small></p>
+            <a href="#Contact">Back to Contact</a>
+        </footer>
+    </main>
+    
+</body>
+</html>
